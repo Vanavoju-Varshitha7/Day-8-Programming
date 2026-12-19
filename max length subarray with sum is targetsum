@@ -1,0 +1,19 @@
+l=[3,4,5,1,2,3,6]
+length=0
+j=0
+i=0
+sum1=0
+count=0
+
+max_num=0
+k=int(input())
+while(j<len(l)):
+    sum1+=l[j]
+    while(sum1>k):
+        sum1=sum1-l[i]        
+        i+=1
+    if(sum1<=k):
+        j+=1
+        if(sum==k):
+            max_num=max(max_num,j-i+1)            
+print(max_num)

@@ -1,0 +1,14 @@
+s=input()
+mx=0
+d={}
+j=0
+i=0
+while(j<len(s)):
+    d[s[j]]=d.get(s[j],0)+1
+    if(len(d)==j-i+1):
+        j+=1
+        mx=max(mx,j-i+1)
+    elif(len(d)!=j-i+1):
+        d[s[i]]=d[s[i]]-1
+mx=max(mx,j-i+1)
+print(mx)
